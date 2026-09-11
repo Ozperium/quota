@@ -34,6 +34,8 @@ AI coding assistants (Codex, Claude Code, Cursor) impose rate limits and weekly 
 npm install -g @ozperium/quota
 ```
 
+New to quota? [Read the announcement on DEV](https://dev.to/pawfromoz/i-built-a-terminal-tool-to-see-your-ai-coding-limits-before-they-stop-you-3a93).
+
 ## Usage
 
 ```
