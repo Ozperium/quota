@@ -15,7 +15,7 @@ $ quota
   quota — your ai usage, at a glance
 
   🟢 Claude Code   ████████████░░  3h 12m of 5h               reset in 2h 48m
-  🟡 Codex         ███░░░░░░░░░░░  3 of 40 requests            reset in 4h 12m
+  🟡 Codex         █░░░░░░░░░░░░░  7% of weekly limit          reset in 1d 1h
   ⚪ Cursor         ──────────────  not connected
   ⚪ Grok           ──────────────  not connected
 
@@ -89,9 +89,11 @@ Model names are matched by substring against a small built-in table (`claude` �
 | Provider    | Status        | Source                          |
 |-------------|---------------|---------------------------------|
 | Claude Code | Local read    | `~/.claude` usage files         |
-| Codex       | Local read    | `~/.codex` state files          |
+| Codex       | Local read    | `~/.codex/sessions` files       |
 | Cursor      | Coming soon   | OAuth                           |
 | Grok        | Coming soon   | OAuth                           |
+
+Codex shows whichever limit (5-hour or weekly) has the least left, as of your last Codex response. If Codex hasn't recorded a limit, or it has reset since, the row shows as unknown. `CODEX_HOME` is respected.
 
 ## Privacy
 
