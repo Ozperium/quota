@@ -14,7 +14,7 @@ $ quota
 
   quota — your ai usage, at a glance
 
-  🟢 Claude Code   ████████████░░  3h 12m of 5h               reset in 2h 48m
+  🟢 Claude Code   █████████░░░░░  64% of 5h limit, 12m old    reset in 2h 48m
   🟡 Codex         █░░░░░░░░░░░░░  7% of weekly limit          reset in 1d 1h
   ⚪ Cursor         ──────────────  not connected
   ⚪ Grok           ──────────────  not connected
@@ -88,10 +88,12 @@ Model names are matched by substring against a small built-in table (`claude` �
 
 | Provider    | Status        | Source                          |
 |-------------|---------------|---------------------------------|
-| Claude Code | Local read    | `~/.claude` usage files         |
+| Claude Code | Local read    | `~/.claude.json`                |
 | Codex       | Local read    | `~/.codex/sessions` files       |
 | Cursor      | Coming soon   | OAuth                           |
 | Grok        | Coming soon   | OAuth                           |
+
+Claude Code shows whichever limit (5-hour or weekly) has the least left, as of the last time Claude Code cached its limits. That isn't on every response, so the row includes the reading's age; run `/usage` in Claude Code to refresh it. If nothing is cached, or it has reset since, the row shows as unknown. Per-model weekly limits aren't included. `CLAUDE_CONFIG_DIR` is respected. Claude Code doesn't document this cache, so an update could change it.
 
 Codex shows whichever limit (5-hour or weekly) has the least left, as of your last Codex response. If Codex hasn't recorded a limit, or it has reset since, the row shows as unknown. `CODEX_HOME` is respected.
 

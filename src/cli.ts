@@ -148,7 +148,7 @@ USAGE
   quota --help                       This help
 
 PROVIDERS (MVP)
-  Claude Code        reads local usage state from ~/.claude
+  Claude Code        reads local usage state from ~/.claude.json
   Codex             reads local usage state from ~/.codex
   Cursor            (coming soon)
   Grok              (coming soon)
